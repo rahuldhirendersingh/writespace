@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  margin: 32px auto;
+  height: 80vh;
+}
+
+.pad {
+  /* margin-top: 32px; */
+  padding-top: 24px;
+  padding-bottom: 24px;
+  border-radius: 32px;
+  margin: 20px 0;
+}
+
+.box {
+  padding: 16px;
+}
+
+.box-img {
+  margin-bottom: 14px;
+}
+
+.box-title {
+  margin-bottom: 16px;
+}
+
+.box-btn {
+  
+  margin-top: 26px;
+  padding: 16px 0;
+}
+
+.blog-box {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  flex-direction: column;
+}
+
+.blog-box img {
+  margin-bottom: 32px;
+}
+
+.blog-box h1,
+.blog-box p {
+  margin-bottom: 20px;
+}
